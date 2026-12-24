@@ -1,0 +1,20 @@
+{
+  "name": "acmdrunner",
+  "package": "acmdrunner",
+  "version": "1.0.0",
+  "title": "مكتبة acmdrunner للغة APL",
+  "description": "مكتبة acmdrunner للغة APL. كلمات عربية للغة APL تلف حزمة acmdrunner.",
+  "entry": "acmdrunner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acmdrunner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acmdrunner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acmdrunner"
+}
